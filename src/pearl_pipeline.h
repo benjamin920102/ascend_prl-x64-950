@@ -12,7 +12,7 @@
 /* Each vector block owns one 64-byte region, including an explicit no-hit result.
  * Keep these constants identical in the host and device translation units. */
 #ifndef PEARL_GRID
-#define PEARL_GRID 20
+#define PEARL_GRID 28
 #endif
 #if PEARL_GRID < 1
 #error "PEARL_GRID must be positive"

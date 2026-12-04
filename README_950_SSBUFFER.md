@@ -53,7 +53,7 @@ A/B GM → L1 → L0A/B → asc_mmad → L0C
 
 ```bash
 source /usr/local/Ascend/cann/set_env.sh
-make kernel MIX_950=ON NPU_ARCH=dav-3510 GRID=20 VEC2X=2
+make kernel MIX_950=ON NPU_ARCH=dav-3510 GRID=28 VEC2X=2
 make miner
 ```
 

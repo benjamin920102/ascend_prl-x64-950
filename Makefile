@@ -8,7 +8,7 @@ ifneq ($(RANK),128)
 endif
 HOST_ARCH ?= $(shell uname -m)
 NPU_ARCH ?= dav-3510
-GRID ?= 20
+GRID ?= 28
 VEC2X ?= 2
 K := 4096
 NINNER := 1
